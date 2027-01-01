@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Video Editor</title>
+<style>
+  body {
+    margin: 0;
+    padding: 24px 16px;
+    background: #17101f;
+    color: #f5effa;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+  }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  p { color: #c5b6d3; line-height: 1.6; }
+  .screen {
+    width: 70%;
+    max-width: 260px;
+    aspect-ratio: 9 / 16;
+    margin: 20px auto 12px;
+    border: 2px solid #6d3a8f;
+    border-radius: 16px;
+    background: #22162e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #c5b6d3;
+  }
+  .timeline {
+    display: flex;
+    gap: 4px;
+    max-width: 260px;
+    width: 70%;
+    margin: 0 auto 24px;
+  }
+  .timeline span {
+    height: 28px;
+    border-radius: 4px;
+    background: #6d3a8f;
+  }
+  button {
+    width: 100%;
+    max-width: 320px;
+    padding: 16px;
+    border: 0;
+    border-radius: 12px;
+    background: #4a3a58;
+    color: #d8cde2;
+    font-size: 17px;
+  }
+</style>
+</head>
+<body>
+  <h1>AI Video Editor</h1>
+  <p>Apni video aur gaana daaliye, edited video paaiye.</p>
+
+  <div class="screen">Preview yahan dikhega</div>
+
+  <div class="timeline">
+    <span style="flex:2"></span>
+    <span style="flex:1"></span>
+    <span style="flex:3"></span>
+    <span style="flex:2"></span>
+  </div>
+
+  <button disabled>Video upload (jaldi aa raha hai)</button>
+</body>
+</html>
